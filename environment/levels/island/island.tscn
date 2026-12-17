@@ -1,4 +1,4 @@
-[gd_scene load_steps=371 format=3 uid="uid://3yckfitk187v"]
+[gd_scene format=3 uid="uid://3yckfitk187v"]
 
 [ext_resource type="Environment" uid="uid://0lam7vhmk4jq" path="res://environment/levels/island/environment_settings.tres" id="1_t05vw"]
 [ext_resource type="PackedScene" uid="uid://bjsu0bu5gjesp" path="res://water/ocean.tscn" id="2_c7rug"]
@@ -2094,73 +2094,73 @@ buffer = PackedFloat32Array(-0.788857, 0.361426, 0.497066, 0.495209, 0.322755, 0
 
 [sub_resource type="MultiMesh" id="MultiMesh_581k6"]
 
-[node name="Island" type="Node"]
+[node name="Island" type="Node" unique_id=1720571678]
 
-[node name="Environment2" type="WorldEnvironment" parent="."]
+[node name="Environment2" type="WorldEnvironment" parent="." unique_id=29969794]
 environment = ExtResource("1_t05vw")
 camera_attributes = SubResource("CameraAttributesPractical_newxm")
 
-[node name="Ocean" parent="." instance=ExtResource("2_c7rug")]
+[node name="Ocean" parent="." unique_id=498741004 instance=ExtResource("2_c7rug")]
 
-[node name="Clouds" parent="." instance=ExtResource("3_t05vw")]
+[node name="Clouds" parent="." unique_id=932692962 instance=ExtResource("3_t05vw")]
 transform = Transform3D(16384, 0, 0, 0, 16384, 0, 0, 0, 16384, 0, 254.735, 153.553)
 mesh = SubResource("PlaneMesh_newxm")
 
-[node name="Sun" type="DirectionalLight3D" parent="."]
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1366598411]
 transform = Transform3D(-0.98014, 0.0731439, 0.184326, -0.0181803, -0.958721, 0.283766, 0.197473, 0.274779, 0.94101, 0, 118.935, 0)
 shadow_enabled = true
 directional_shadow_blend_splits = true
 directional_shadow_max_distance = 256.0
 
-[node name="Environment" type="Node3D" parent="."]
+[node name="Environment" type="Node3D" parent="." unique_id=590103790]
 
-[node name="Terrain" type="StaticBody3D" parent="Environment"]
+[node name="Terrain" type="StaticBody3D" parent="Environment" unique_id=1159503969]
 collision_layer = 8
 collision_mask = 15
 
-[node name="Terrain" type="MeshInstance3D" parent="Environment/Terrain"]
+[node name="Terrain" type="MeshInstance3D" parent="Environment/Terrain" unique_id=1870129245]
 material_override = ExtResource("3_uweqc")
 mesh = ExtResource("3_klifk")
 skeleton = NodePath("../..")
 
-[node name="TireMarksManager" type="Node" parent="Environment/Terrain/Terrain" groups=["tire_marks"]]
+[node name="TireMarksManager" type="Node" parent="Environment/Terrain/Terrain" unique_id=1880133297 groups=["tire_marks"]]
 script = ExtResource("6_p5bjt")
 texture_resolution = Vector2i(4096, 4096)
 texture_size = Vector2(128, 128)
 island_material = Array[ShaderMaterial]([ExtResource("3_uweqc"), ExtResource("11_newxm")])
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/Terrain"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/Terrain" unique_id=912084034]
 shape = SubResource("ConcavePolygonShape3D_363ur")
 
-[node name="RaceTrack" type="StaticBody3D" parent="Environment"]
+[node name="RaceTrack" type="StaticBody3D" parent="Environment" unique_id=1055710233]
 collision_layer = 16
 collision_mask = 15
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/RaceTrack"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/RaceTrack" unique_id=1302743316]
 shape = SubResource("ConcavePolygonShape3D_46sum")
 
-[node name="RaceTrack" type="MeshInstance3D" parent="Environment/RaceTrack"]
+[node name="RaceTrack" type="MeshInstance3D" parent="Environment/RaceTrack" unique_id=1332021537]
 mesh = ExtResource("4_x1uxq")
 skeleton = NodePath("../..")
 surface_material_override/0 = ExtResource("7_lrw2k")
 surface_material_override/1 = ExtResource("7_127si")
 surface_material_override/2 = ExtResource("7_nf7mm")
 
-[node name="BoostPanel" parent="Environment" instance=ExtResource("12_7mm15")]
+[node name="BoostPanel" parent="Environment" unique_id=1774032545 instance=ExtResource("12_7mm15")]
 transform = Transform3D(0.797032, -0.0770362, 0.0383541, 0.0647526, 0.990223, -0.113611, -0.0233816, 0.116294, 0.992785, 115.399, 12.5, -58.474)
 
-[node name="BoostPanel2" parent="Environment" instance=ExtResource("12_7mm15")]
+[node name="BoostPanel2" parent="Environment" unique_id=1337295354 instance=ExtResource("12_7mm15")]
 transform = Transform3D(-0.796827, 0.0884617, 0.00950238, 0.0710675, 0.982916, 0.1612, 0.00393599, 0.161405, -0.986876, -19.0298, 9.53928, -60.9184)
 
-[node name="FinishLine" type="StaticBody3D" parent="Environment"]
+[node name="FinishLine" type="StaticBody3D" parent="Environment" unique_id=817762178]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Environment/FinishLine"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Environment/FinishLine" unique_id=420206848]
 mesh = ExtResource("11_v42xc")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/FinishLine"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Environment/FinishLine" unique_id=1872202299]
 shape = SubResource("ConcavePolygonShape3D_v42xc")
 
-[node name="Details" type="Node3D" parent="." node_paths=PackedStringArray("collider", "terrain_mesh_instance")]
+[node name="Details" type="Node3D" parent="." unique_id=956995349 node_paths=PackedStringArray("collider", "terrain_mesh_instance")]
 script = ExtResource("8_46sum")
 collider = NodePath("../Environment/Terrain")
 terrain_mesh_instance = NodePath("../Environment/Terrain/Terrain")
@@ -2168,2381 +2168,2381 @@ terrain_texture = ExtResource("13_363ur")
 detail_grid_size = 1.0
 detail_mesh = ExtResource("9_5in56")
 detail_material = ExtResource("11_newxm")
-rules_vertical_range = Vector2(2, 1e+06)
+rules_vertical_range = Vector2(2, 1000000)
 visibility_max_range = 96.0
 bounds_size = Vector3(680, 256, 680)
 bounds_center = Vector3(0, -10, 0)
 bounds_subdivsion = Vector3i(32, 1, 32)
 
-[node name="@MultiMeshInstance3D@26009" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26009" type="MultiMeshInstance3D" parent="Details" unique_id=1267969677]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -233.75, -138, 42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3l4hx")
 
-[node name="@MultiMeshInstance3D@26010" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26010" type="MultiMeshInstance3D" parent="Details" unique_id=1387722093]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -233.75, -138, 63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_p5bjt")
 
-[node name="@MultiMeshInstance3D@26011" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26011" type="MultiMeshInstance3D" parent="Details" unique_id=773328837]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -233.75, -138, 85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_od1c0")
 
-[node name="@MultiMeshInstance3D@26012" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26012" type="MultiMeshInstance3D" parent="Details" unique_id=894581574]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -233.75, -138, 106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_i2m1e")
 
-[node name="@MultiMeshInstance3D@26013" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26013" type="MultiMeshInstance3D" parent="Details" unique_id=192909921]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -233.75, -138, 127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_j3b07")
 
-[node name="@MultiMeshInstance3D@26014" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26014" type="MultiMeshInstance3D" parent="Details" unique_id=95540425]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -233.75, -138, 148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_hm3bd")
 
-[node name="@MultiMeshInstance3D@26015" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26015" type="MultiMeshInstance3D" parent="Details" unique_id=1517358900]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, -276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_fqyw8")
 
-[node name="@MultiMeshInstance3D@26016" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26016" type="MultiMeshInstance3D" parent="Details" unique_id=1222746972]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_txciv")
 
-[node name="@MultiMeshInstance3D@26017" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26017" type="MultiMeshInstance3D" parent="Details" unique_id=1398496404]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_pam5j")
 
-[node name="@MultiMeshInstance3D@26018" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26018" type="MultiMeshInstance3D" parent="Details" unique_id=960891866]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_tl4rp")
 
-[node name="@MultiMeshInstance3D@26019" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26019" type="MultiMeshInstance3D" parent="Details" unique_id=555117200]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_c5cy5")
 
-[node name="@MultiMeshInstance3D@26020" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26020" type="MultiMeshInstance3D" parent="Details" unique_id=1507640905]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_6b51g")
 
-[node name="@MultiMeshInstance3D@26021" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26021" type="MultiMeshInstance3D" parent="Details" unique_id=377634768]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_itnxf")
 
-[node name="@MultiMeshInstance3D@26022" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26022" type="MultiMeshInstance3D" parent="Details" unique_id=1822518270]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_xxeoc")
 
-[node name="@MultiMeshInstance3D@26023" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26023" type="MultiMeshInstance3D" parent="Details" unique_id=1331068438]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_2iff7")
 
-[node name="@MultiMeshInstance3D@26024" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26024" type="MultiMeshInstance3D" parent="Details" unique_id=1182613139]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_kpejn")
 
-[node name="@MultiMeshInstance3D@26025" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26025" type="MultiMeshInstance3D" parent="Details" unique_id=139696002]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, 21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_42tun")
 
-[node name="@MultiMeshInstance3D@26026" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26026" type="MultiMeshInstance3D" parent="Details" unique_id=1491888003]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, 42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_5o1ko")
 
-[node name="@MultiMeshInstance3D@26027" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26027" type="MultiMeshInstance3D" parent="Details" unique_id=556810245]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, 63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_6lmno")
 
-[node name="@MultiMeshInstance3D@26028" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26028" type="MultiMeshInstance3D" parent="Details" unique_id=146941118]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, 85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3fpe5")
 
-[node name="@MultiMeshInstance3D@26029" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26029" type="MultiMeshInstance3D" parent="Details" unique_id=930189397]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, 106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_bcr8b")
 
-[node name="@MultiMeshInstance3D@26030" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26030" type="MultiMeshInstance3D" parent="Details" unique_id=1691957683]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, 127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_vbaly")
 
-[node name="@MultiMeshInstance3D@26031" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26031" type="MultiMeshInstance3D" parent="Details" unique_id=552798148]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -212.5, -138, 148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_bcwls")
 
-[node name="@MultiMeshInstance3D@26032" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26032" type="MultiMeshInstance3D" parent="Details" unique_id=1551305283]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_mvfr0")
 
-[node name="@MultiMeshInstance3D@26033" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26033" type="MultiMeshInstance3D" parent="Details" unique_id=685583766]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_7wn6c")
 
-[node name="@MultiMeshInstance3D@26034" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26034" type="MultiMeshInstance3D" parent="Details" unique_id=939390370]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_i3qhb")
 
-[node name="@MultiMeshInstance3D@26035" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26035" type="MultiMeshInstance3D" parent="Details" unique_id=2146142304]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_jwfvd")
 
-[node name="@MultiMeshInstance3D@26036" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26036" type="MultiMeshInstance3D" parent="Details" unique_id=1841175424]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_cyhh3")
 
-[node name="@MultiMeshInstance3D@26037" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26037" type="MultiMeshInstance3D" parent="Details" unique_id=220292710]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_4lc84")
 
-[node name="@MultiMeshInstance3D@26038" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26038" type="MultiMeshInstance3D" parent="Details" unique_id=609850537]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_nl31b")
 
-[node name="@MultiMeshInstance3D@26039" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26039" type="MultiMeshInstance3D" parent="Details" unique_id=776695756]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_aqyv1")
 
-[node name="@MultiMeshInstance3D@26040" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26040" type="MultiMeshInstance3D" parent="Details" unique_id=1544719062]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_fw0yc")
 
-[node name="@MultiMeshInstance3D@26041" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26041" type="MultiMeshInstance3D" parent="Details" unique_id=340724636]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_mgb0f")
 
-[node name="@MultiMeshInstance3D@26042" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26042" type="MultiMeshInstance3D" parent="Details" unique_id=262467130]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_pat7i")
 
-[node name="@MultiMeshInstance3D@26043" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26043" type="MultiMeshInstance3D" parent="Details" unique_id=479966498]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_5cgxp")
 
-[node name="@MultiMeshInstance3D@26044" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26044" type="MultiMeshInstance3D" parent="Details" unique_id=1771923094]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_jtbbl")
 
-[node name="@MultiMeshInstance3D@26045" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26045" type="MultiMeshInstance3D" parent="Details" unique_id=1080911048]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, 21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_o1a3f")
 
-[node name="@MultiMeshInstance3D@26046" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26046" type="MultiMeshInstance3D" parent="Details" unique_id=2123312407]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, 42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ej2n0")
 
-[node name="@MultiMeshInstance3D@26047" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26047" type="MultiMeshInstance3D" parent="Details" unique_id=826639731]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, 63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_elks4")
 
-[node name="@MultiMeshInstance3D@26048" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26048" type="MultiMeshInstance3D" parent="Details" unique_id=562852791]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, 85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_6ynuh")
 
-[node name="@MultiMeshInstance3D@26049" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26049" type="MultiMeshInstance3D" parent="Details" unique_id=1971732258]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, 106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_dsx3m")
 
-[node name="@MultiMeshInstance3D@26050" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26050" type="MultiMeshInstance3D" parent="Details" unique_id=1699441710]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, 127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_i6qh4")
 
-[node name="@MultiMeshInstance3D@26051" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26051" type="MultiMeshInstance3D" parent="Details" unique_id=464758142]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, 148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_j5ewl")
 
-[node name="@MultiMeshInstance3D@26052" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26052" type="MultiMeshInstance3D" parent="Details" unique_id=728325855]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -191.25, -138, 170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_w5ogo")
 
-[node name="@MultiMeshInstance3D@26053" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26053" type="MultiMeshInstance3D" parent="Details" unique_id=1212407802]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_v3o56")
 
-[node name="@MultiMeshInstance3D@26054" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26054" type="MultiMeshInstance3D" parent="Details" unique_id=1296631467]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_yoxh2")
 
-[node name="@MultiMeshInstance3D@26055" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26055" type="MultiMeshInstance3D" parent="Details" unique_id=820041391]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_52svr")
 
-[node name="@MultiMeshInstance3D@26056" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26056" type="MultiMeshInstance3D" parent="Details" unique_id=70095545]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_awitx")
 
-[node name="@MultiMeshInstance3D@26057" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26057" type="MultiMeshInstance3D" parent="Details" unique_id=1907087157]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_cmgf8")
 
-[node name="@MultiMeshInstance3D@26058" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26058" type="MultiMeshInstance3D" parent="Details" unique_id=2126113016]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3n4e1")
 
-[node name="@MultiMeshInstance3D@26059" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26059" type="MultiMeshInstance3D" parent="Details" unique_id=185847182]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_56xkh")
 
-[node name="@MultiMeshInstance3D@26060" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26060" type="MultiMeshInstance3D" parent="Details" unique_id=927837976]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_tm37h")
 
-[node name="@MultiMeshInstance3D@26061" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26061" type="MultiMeshInstance3D" parent="Details" unique_id=2135365652]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_elk6h")
 
-[node name="@MultiMeshInstance3D@26062" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26062" type="MultiMeshInstance3D" parent="Details" unique_id=827034076]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_twkk7")
 
-[node name="@MultiMeshInstance3D@26063" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26063" type="MultiMeshInstance3D" parent="Details" unique_id=1286221253]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_f61sy")
 
-[node name="@MultiMeshInstance3D@26064" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26064" type="MultiMeshInstance3D" parent="Details" unique_id=122297668]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_7rbm4")
 
-[node name="@MultiMeshInstance3D@26065" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26065" type="MultiMeshInstance3D" parent="Details" unique_id=2026609284]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_da7vk")
 
-[node name="@MultiMeshInstance3D@26066" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26066" type="MultiMeshInstance3D" parent="Details" unique_id=1476362518]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_gcm5p")
 
-[node name="@MultiMeshInstance3D@26067" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26067" type="MultiMeshInstance3D" parent="Details" unique_id=1027793067]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, 21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_oaaes")
 
-[node name="@MultiMeshInstance3D@26068" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26068" type="MultiMeshInstance3D" parent="Details" unique_id=1771622276]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, 42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_g4gso")
 
-[node name="@MultiMeshInstance3D@26069" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26069" type="MultiMeshInstance3D" parent="Details" unique_id=1489472417]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, 63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_slri1")
 
-[node name="@MultiMeshInstance3D@26070" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26070" type="MultiMeshInstance3D" parent="Details" unique_id=1442456245]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, 85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_osqxp")
 
-[node name="@MultiMeshInstance3D@26071" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26071" type="MultiMeshInstance3D" parent="Details" unique_id=320338946]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, 106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_i8jcf")
 
-[node name="@MultiMeshInstance3D@26072" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26072" type="MultiMeshInstance3D" parent="Details" unique_id=662529435]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, 127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ld38t")
 
-[node name="@MultiMeshInstance3D@26073" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26073" type="MultiMeshInstance3D" parent="Details" unique_id=1764965726]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, 148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_e0shj")
 
-[node name="@MultiMeshInstance3D@26074" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26074" type="MultiMeshInstance3D" parent="Details" unique_id=580006870]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -170, -138, 170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_gay6t")
 
-[node name="@MultiMeshInstance3D@26075" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26075" type="MultiMeshInstance3D" parent="Details" unique_id=818083640]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_hvyky")
 
-[node name="@MultiMeshInstance3D@26076" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26076" type="MultiMeshInstance3D" parent="Details" unique_id=2061260905]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_412du")
 
-[node name="@MultiMeshInstance3D@26077" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26077" type="MultiMeshInstance3D" parent="Details" unique_id=290443743]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_dc8ke")
 
-[node name="@MultiMeshInstance3D@26078" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26078" type="MultiMeshInstance3D" parent="Details" unique_id=1429584519]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_g6mk0")
 
-[node name="@MultiMeshInstance3D@26079" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26079" type="MultiMeshInstance3D" parent="Details" unique_id=240166195]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_edmar")
 
-[node name="@MultiMeshInstance3D@26080" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26080" type="MultiMeshInstance3D" parent="Details" unique_id=262255244]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_7w546")
 
-[node name="@MultiMeshInstance3D@26081" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26081" type="MultiMeshInstance3D" parent="Details" unique_id=467927342]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ngd0a")
 
-[node name="@MultiMeshInstance3D@26082" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26082" type="MultiMeshInstance3D" parent="Details" unique_id=197144944]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_mpbit")
 
-[node name="@MultiMeshInstance3D@26083" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26083" type="MultiMeshInstance3D" parent="Details" unique_id=1877509147]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_xhxns")
 
-[node name="@MultiMeshInstance3D@26084" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26084" type="MultiMeshInstance3D" parent="Details" unique_id=1591875871]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_vh6p7")
 
-[node name="@MultiMeshInstance3D@26085" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26085" type="MultiMeshInstance3D" parent="Details" unique_id=1168897080]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_j23vo")
 
-[node name="@MultiMeshInstance3D@26086" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26086" type="MultiMeshInstance3D" parent="Details" unique_id=1799632516]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_beh26")
 
-[node name="@MultiMeshInstance3D@26087" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26087" type="MultiMeshInstance3D" parent="Details" unique_id=1177071159]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_42akw")
 
-[node name="@MultiMeshInstance3D@26088" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26088" type="MultiMeshInstance3D" parent="Details" unique_id=148774638]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_l8gff")
 
-[node name="@MultiMeshInstance3D@26089" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26089" type="MultiMeshInstance3D" parent="Details" unique_id=1912907449]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, 21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ow7yw")
 
-[node name="@MultiMeshInstance3D@26090" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26090" type="MultiMeshInstance3D" parent="Details" unique_id=1718640441]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, 42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_uyr6c")
 
-[node name="@MultiMeshInstance3D@26091" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26091" type="MultiMeshInstance3D" parent="Details" unique_id=1314404320]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, 63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_fwonr")
 
-[node name="@MultiMeshInstance3D@26092" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26092" type="MultiMeshInstance3D" parent="Details" unique_id=863647587]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, 85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_pq8ve")
 
-[node name="@MultiMeshInstance3D@26093" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26093" type="MultiMeshInstance3D" parent="Details" unique_id=625506895]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, 106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_4xfih")
 
-[node name="@MultiMeshInstance3D@26094" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26094" type="MultiMeshInstance3D" parent="Details" unique_id=1908673015]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, 127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_t3t47")
 
-[node name="@MultiMeshInstance3D@26095" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26095" type="MultiMeshInstance3D" parent="Details" unique_id=1429509094]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, 148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_nlmma")
 
-[node name="@MultiMeshInstance3D@26096" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26096" type="MultiMeshInstance3D" parent="Details" unique_id=133100213]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -148.75, -138, 170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_5e8no")
 
-[node name="@MultiMeshInstance3D@26097" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26097" type="MultiMeshInstance3D" parent="Details" unique_id=692072937]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_joiia")
 
-[node name="@MultiMeshInstance3D@26098" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26098" type="MultiMeshInstance3D" parent="Details" unique_id=1335790763]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_i2lv4")
 
-[node name="@MultiMeshInstance3D@26099" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26099" type="MultiMeshInstance3D" parent="Details" unique_id=688962462]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_frktf")
 
-[node name="@MultiMeshInstance3D@26100" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26100" type="MultiMeshInstance3D" parent="Details" unique_id=1708987160]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_1pvyu")
 
-[node name="@MultiMeshInstance3D@26101" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26101" type="MultiMeshInstance3D" parent="Details" unique_id=1153342755]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_rndwk")
 
-[node name="@MultiMeshInstance3D@26102" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26102" type="MultiMeshInstance3D" parent="Details" unique_id=209698052]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_yx2u0")
 
-[node name="@MultiMeshInstance3D@26103" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26103" type="MultiMeshInstance3D" parent="Details" unique_id=817162018]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_d7y8v")
 
-[node name="@MultiMeshInstance3D@26104" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26104" type="MultiMeshInstance3D" parent="Details" unique_id=1758101650]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_6pby7")
 
-[node name="@MultiMeshInstance3D@26105" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26105" type="MultiMeshInstance3D" parent="Details" unique_id=292882889]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_bvkse")
 
-[node name="@MultiMeshInstance3D@26106" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26106" type="MultiMeshInstance3D" parent="Details" unique_id=730702203]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_8qoca")
 
-[node name="@MultiMeshInstance3D@26107" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26107" type="MultiMeshInstance3D" parent="Details" unique_id=1489468156]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_xg86v")
 
-[node name="@MultiMeshInstance3D@26108" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26108" type="MultiMeshInstance3D" parent="Details" unique_id=1684670916]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ovx63")
 
-[node name="@MultiMeshInstance3D@26109" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26109" type="MultiMeshInstance3D" parent="Details" unique_id=289745205]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_1vfp0")
 
-[node name="@MultiMeshInstance3D@26110" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26110" type="MultiMeshInstance3D" parent="Details" unique_id=1700493260]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, 21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_imjev")
 
-[node name="@MultiMeshInstance3D@26111" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26111" type="MultiMeshInstance3D" parent="Details" unique_id=957012322]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, 42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_dkh2t")
 
-[node name="@MultiMeshInstance3D@26112" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26112" type="MultiMeshInstance3D" parent="Details" unique_id=754832050]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, 63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_wtflj")
 
-[node name="@MultiMeshInstance3D@26113" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26113" type="MultiMeshInstance3D" parent="Details" unique_id=1519827557]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, 85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_kxkmk")
 
-[node name="@MultiMeshInstance3D@26114" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26114" type="MultiMeshInstance3D" parent="Details" unique_id=523435668]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, 106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_1fgnu")
 
-[node name="@MultiMeshInstance3D@26115" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26115" type="MultiMeshInstance3D" parent="Details" unique_id=156899887]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, 127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_u7dtl")
 
-[node name="@MultiMeshInstance3D@26116" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26116" type="MultiMeshInstance3D" parent="Details" unique_id=527589991]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -127.5, -138, 148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_6epcd")
 
-[node name="@MultiMeshInstance3D@26117" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26117" type="MultiMeshInstance3D" parent="Details" unique_id=1029815206]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_xry5p")
 
-[node name="@MultiMeshInstance3D@26118" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26118" type="MultiMeshInstance3D" parent="Details" unique_id=1587924503]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3ry2w")
 
-[node name="@MultiMeshInstance3D@26119" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26119" type="MultiMeshInstance3D" parent="Details" unique_id=675375318]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_qb6um")
 
-[node name="@MultiMeshInstance3D@26120" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26120" type="MultiMeshInstance3D" parent="Details" unique_id=1293243047]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_t7oqc")
 
-[node name="@MultiMeshInstance3D@26121" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26121" type="MultiMeshInstance3D" parent="Details" unique_id=695695958]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_54akr")
 
-[node name="@MultiMeshInstance3D@26122" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26122" type="MultiMeshInstance3D" parent="Details" unique_id=1335753914]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_72ml4")
 
-[node name="@MultiMeshInstance3D@26123" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26123" type="MultiMeshInstance3D" parent="Details" unique_id=1477323362]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_lrtcg")
 
-[node name="@MultiMeshInstance3D@26124" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26124" type="MultiMeshInstance3D" parent="Details" unique_id=139147360]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_54jqi")
 
-[node name="@MultiMeshInstance3D@26125" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26125" type="MultiMeshInstance3D" parent="Details" unique_id=1987080228]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_r6xca")
 
-[node name="@MultiMeshInstance3D@26126" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26126" type="MultiMeshInstance3D" parent="Details" unique_id=1799112308]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ykuv1")
 
-[node name="@MultiMeshInstance3D@26127" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26127" type="MultiMeshInstance3D" parent="Details" unique_id=989333729]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_scvuc")
 
-[node name="@MultiMeshInstance3D@26128" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26128" type="MultiMeshInstance3D" parent="Details" unique_id=898823409]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_44d4r")
 
-[node name="@MultiMeshInstance3D@26129" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26129" type="MultiMeshInstance3D" parent="Details" unique_id=2042671235]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, 21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_sr68i")
 
-[node name="@MultiMeshInstance3D@26130" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26130" type="MultiMeshInstance3D" parent="Details" unique_id=65565279]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, 42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_abn86")
 
-[node name="@MultiMeshInstance3D@26131" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26131" type="MultiMeshInstance3D" parent="Details" unique_id=1468290949]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, 63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_s5j7i")
 
-[node name="@MultiMeshInstance3D@26132" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26132" type="MultiMeshInstance3D" parent="Details" unique_id=1419671147]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, 85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_pjdya")
 
-[node name="@MultiMeshInstance3D@26133" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26133" type="MultiMeshInstance3D" parent="Details" unique_id=1911885160]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, 106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_0dkw8")
 
-[node name="@MultiMeshInstance3D@26134" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26134" type="MultiMeshInstance3D" parent="Details" unique_id=1233650634]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, 127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_xnvic")
 
-[node name="@MultiMeshInstance3D@26135" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26135" type="MultiMeshInstance3D" parent="Details" unique_id=1887017688]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -106.25, -138, 148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_jx64l")
 
-[node name="@MultiMeshInstance3D@26136" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26136" type="MultiMeshInstance3D" parent="Details" unique_id=646528989]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_votlp")
 
-[node name="@MultiMeshInstance3D@26137" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26137" type="MultiMeshInstance3D" parent="Details" unique_id=2079404803]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_w5t7l")
 
-[node name="@MultiMeshInstance3D@26138" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26138" type="MultiMeshInstance3D" parent="Details" unique_id=1593653796]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_8so18")
 
-[node name="@MultiMeshInstance3D@26139" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26139" type="MultiMeshInstance3D" parent="Details" unique_id=620630107]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_nwou4")
 
-[node name="@MultiMeshInstance3D@26140" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26140" type="MultiMeshInstance3D" parent="Details" unique_id=141747756]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_rf621")
 
-[node name="@MultiMeshInstance3D@26141" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26141" type="MultiMeshInstance3D" parent="Details" unique_id=1399259630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_htpnh")
 
-[node name="@MultiMeshInstance3D@26142" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26142" type="MultiMeshInstance3D" parent="Details" unique_id=1951926488]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_xngqw")
 
-[node name="@MultiMeshInstance3D@26143" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26143" type="MultiMeshInstance3D" parent="Details" unique_id=1322616558]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_tec52")
 
-[node name="@MultiMeshInstance3D@26144" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26144" type="MultiMeshInstance3D" parent="Details" unique_id=152327113]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_1xxtv")
 
-[node name="@MultiMeshInstance3D@26145" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26145" type="MultiMeshInstance3D" parent="Details" unique_id=277426152]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_cwl3x")
 
-[node name="@MultiMeshInstance3D@26146" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26146" type="MultiMeshInstance3D" parent="Details" unique_id=69017569]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_1h23w")
 
-[node name="@MultiMeshInstance3D@26147" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26147" type="MultiMeshInstance3D" parent="Details" unique_id=1729497440]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_h8qlk")
 
-[node name="@MultiMeshInstance3D@26148" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26148" type="MultiMeshInstance3D" parent="Details" unique_id=1988706574]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, 21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_tecpj")
 
-[node name="@MultiMeshInstance3D@26149" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26149" type="MultiMeshInstance3D" parent="Details" unique_id=1296225801]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, 42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_puph0")
 
-[node name="@MultiMeshInstance3D@26150" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26150" type="MultiMeshInstance3D" parent="Details" unique_id=798440909]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, 63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_8jyxr")
 
-[node name="@MultiMeshInstance3D@26151" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26151" type="MultiMeshInstance3D" parent="Details" unique_id=644537625]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, 85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_d5m8y")
 
-[node name="@MultiMeshInstance3D@26152" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26152" type="MultiMeshInstance3D" parent="Details" unique_id=1429552954]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, 106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_onnh2")
 
-[node name="@MultiMeshInstance3D@26153" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26153" type="MultiMeshInstance3D" parent="Details" unique_id=2071579083]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, 127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ur4rv")
 
-[node name="@MultiMeshInstance3D@26154" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26154" type="MultiMeshInstance3D" parent="Details" unique_id=789509872]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, -138, 148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ud25h")
 
-[node name="@MultiMeshInstance3D@26155" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26155" type="MultiMeshInstance3D" parent="Details" unique_id=1805511008]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_2hq5k")
 
-[node name="@MultiMeshInstance3D@26156" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26156" type="MultiMeshInstance3D" parent="Details" unique_id=1494423548]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_vet6y")
 
-[node name="@MultiMeshInstance3D@26157" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26157" type="MultiMeshInstance3D" parent="Details" unique_id=1219431766]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_orodm")
 
-[node name="@MultiMeshInstance3D@26158" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26158" type="MultiMeshInstance3D" parent="Details" unique_id=1837094899]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ffeod")
 
-[node name="@MultiMeshInstance3D@26159" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26159" type="MultiMeshInstance3D" parent="Details" unique_id=246588421]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_gaoqj")
 
-[node name="@MultiMeshInstance3D@26160" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26160" type="MultiMeshInstance3D" parent="Details" unique_id=1978807196]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_2djlx")
 
-[node name="@MultiMeshInstance3D@26161" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26161" type="MultiMeshInstance3D" parent="Details" unique_id=1640319975]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_h3y3q")
 
-[node name="@MultiMeshInstance3D@26162" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26162" type="MultiMeshInstance3D" parent="Details" unique_id=1729576358]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_r2otc")
 
-[node name="@MultiMeshInstance3D@26163" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26163" type="MultiMeshInstance3D" parent="Details" unique_id=421185256]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_5gi7d")
 
-[node name="@MultiMeshInstance3D@26164" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26164" type="MultiMeshInstance3D" parent="Details" unique_id=1068556346]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_12d2r")
 
-[node name="@MultiMeshInstance3D@26165" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26165" type="MultiMeshInstance3D" parent="Details" unique_id=133724438]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_vr523")
 
-[node name="@MultiMeshInstance3D@26166" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26166" type="MultiMeshInstance3D" parent="Details" unique_id=1341729216]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_5xi6j")
 
-[node name="@MultiMeshInstance3D@26167" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26167" type="MultiMeshInstance3D" parent="Details" unique_id=1440158491]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, 21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_bpq4i")
 
-[node name="@MultiMeshInstance3D@26168" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26168" type="MultiMeshInstance3D" parent="Details" unique_id=1088410977]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, 42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_jrb58")
 
-[node name="@MultiMeshInstance3D@26169" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26169" type="MultiMeshInstance3D" parent="Details" unique_id=265787903]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, 63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_cmnr6")
 
-[node name="@MultiMeshInstance3D@26170" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26170" type="MultiMeshInstance3D" parent="Details" unique_id=1446759291]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, 85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_01bi3")
 
-[node name="@MultiMeshInstance3D@26171" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26171" type="MultiMeshInstance3D" parent="Details" unique_id=1757440521]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, 106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_g4hf4")
 
-[node name="@MultiMeshInstance3D@26172" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26172" type="MultiMeshInstance3D" parent="Details" unique_id=1339165899]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, 127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_e35ne")
 
-[node name="@MultiMeshInstance3D@26173" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26173" type="MultiMeshInstance3D" parent="Details" unique_id=2053706101]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.75, -138, 148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_admgg")
 
-[node name="@MultiMeshInstance3D@26174" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26174" type="MultiMeshInstance3D" parent="Details" unique_id=300481476]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_dyr6i")
 
-[node name="@MultiMeshInstance3D@26175" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26175" type="MultiMeshInstance3D" parent="Details" unique_id=1619774204]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_wcat1")
 
-[node name="@MultiMeshInstance3D@26176" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26176" type="MultiMeshInstance3D" parent="Details" unique_id=974826093]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_c51ti")
 
-[node name="@MultiMeshInstance3D@26177" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26177" type="MultiMeshInstance3D" parent="Details" unique_id=1762742293]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_r4ejh")
 
-[node name="@MultiMeshInstance3D@26178" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26178" type="MultiMeshInstance3D" parent="Details" unique_id=1904950090]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_f8u6u")
 
-[node name="@MultiMeshInstance3D@26179" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26179" type="MultiMeshInstance3D" parent="Details" unique_id=983531195]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_h4nsg")
 
-[node name="@MultiMeshInstance3D@26180" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26180" type="MultiMeshInstance3D" parent="Details" unique_id=1661667137]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_suqfd")
 
-[node name="@MultiMeshInstance3D@26181" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26181" type="MultiMeshInstance3D" parent="Details" unique_id=904194044]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_bcfp4")
 
-[node name="@MultiMeshInstance3D@26182" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26182" type="MultiMeshInstance3D" parent="Details" unique_id=225512740]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ao0qk")
 
-[node name="@MultiMeshInstance3D@26183" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26183" type="MultiMeshInstance3D" parent="Details" unique_id=1681741081]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_6acqa")
 
-[node name="@MultiMeshInstance3D@26184" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26184" type="MultiMeshInstance3D" parent="Details" unique_id=2039283121]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_bkfl5")
 
-[node name="@MultiMeshInstance3D@26185" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26185" type="MultiMeshInstance3D" parent="Details" unique_id=699696411]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_b7u34")
 
-[node name="@MultiMeshInstance3D@26186" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26186" type="MultiMeshInstance3D" parent="Details" unique_id=919665285]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, 42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_hnlem")
 
-[node name="@MultiMeshInstance3D@26187" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26187" type="MultiMeshInstance3D" parent="Details" unique_id=1380869564]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, 63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_hea38")
 
-[node name="@MultiMeshInstance3D@26188" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26188" type="MultiMeshInstance3D" parent="Details" unique_id=812835432]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, 85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_mxlmh")
 
-[node name="@MultiMeshInstance3D@26189" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26189" type="MultiMeshInstance3D" parent="Details" unique_id=295583975]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.5, -138, 106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_sbfjj")
 
-[node name="@MultiMeshInstance3D@26190" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26190" type="MultiMeshInstance3D" parent="Details" unique_id=1006006087]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_pwhyv")
 
-[node name="@MultiMeshInstance3D@26191" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26191" type="MultiMeshInstance3D" parent="Details" unique_id=215190769]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_5ynru")
 
-[node name="@MultiMeshInstance3D@26192" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26192" type="MultiMeshInstance3D" parent="Details" unique_id=1159776625]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_t6gi6")
 
-[node name="@MultiMeshInstance3D@26193" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26193" type="MultiMeshInstance3D" parent="Details" unique_id=1277412846]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_i2vuq")
 
-[node name="@MultiMeshInstance3D@26194" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26194" type="MultiMeshInstance3D" parent="Details" unique_id=28530332]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_em17s")
 
-[node name="@MultiMeshInstance3D@26195" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26195" type="MultiMeshInstance3D" parent="Details" unique_id=1242831196]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_r2vh0")
 
-[node name="@MultiMeshInstance3D@26196" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26196" type="MultiMeshInstance3D" parent="Details" unique_id=658399687]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_qdhnj")
 
-[node name="@MultiMeshInstance3D@26197" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26197" type="MultiMeshInstance3D" parent="Details" unique_id=408717323]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_7gmfw")
 
-[node name="@MultiMeshInstance3D@26198" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26198" type="MultiMeshInstance3D" parent="Details" unique_id=844095441]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ynoba")
 
-[node name="@MultiMeshInstance3D@26199" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26199" type="MultiMeshInstance3D" parent="Details" unique_id=1861510814]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_b2cct")
 
-[node name="@MultiMeshInstance3D@26200" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26200" type="MultiMeshInstance3D" parent="Details" unique_id=298483281]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_kdyxb")
 
-[node name="@MultiMeshInstance3D@26201" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26201" type="MultiMeshInstance3D" parent="Details" unique_id=1873206509]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.25, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3jsev")
 
-[node name="@MultiMeshInstance3D@26202" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26202" type="MultiMeshInstance3D" parent="Details" unique_id=1105089330]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_nyobx")
 
-[node name="@MultiMeshInstance3D@26203" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26203" type="MultiMeshInstance3D" parent="Details" unique_id=742817340]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_vp332")
 
-[node name="@MultiMeshInstance3D@26204" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26204" type="MultiMeshInstance3D" parent="Details" unique_id=1889098744]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_n40if")
 
-[node name="@MultiMeshInstance3D@26205" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26205" type="MultiMeshInstance3D" parent="Details" unique_id=454712125]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_cl5ns")
 
-[node name="@MultiMeshInstance3D@26206" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26206" type="MultiMeshInstance3D" parent="Details" unique_id=9697905]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_sl8c2")
 
-[node name="@MultiMeshInstance3D@26207" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26207" type="MultiMeshInstance3D" parent="Details" unique_id=28545965]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_lddr2")
 
-[node name="@MultiMeshInstance3D@26208" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26208" type="MultiMeshInstance3D" parent="Details" unique_id=37741865]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_bafuw")
 
-[node name="@MultiMeshInstance3D@26209" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26209" type="MultiMeshInstance3D" parent="Details" unique_id=164210866]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_g85g0")
 
-[node name="@MultiMeshInstance3D@26210" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26210" type="MultiMeshInstance3D" parent="Details" unique_id=1096054390]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_0huj2")
 
-[node name="@MultiMeshInstance3D@26211" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26211" type="MultiMeshInstance3D" parent="Details" unique_id=1505984993]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_wd65b")
 
-[node name="@MultiMeshInstance3D@26212" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26212" type="MultiMeshInstance3D" parent="Details" unique_id=1836498331]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_xqnpm")
 
-[node name="@MultiMeshInstance3D@26213" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26213" type="MultiMeshInstance3D" parent="Details" unique_id=1408987985]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3e37y")
 
-[node name="@MultiMeshInstance3D@26214" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26214" type="MultiMeshInstance3D" parent="Details" unique_id=593215542]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_hp1m7")
 
-[node name="@MultiMeshInstance3D@26215" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26215" type="MultiMeshInstance3D" parent="Details" unique_id=649054067]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_jkexp")
 
-[node name="@MultiMeshInstance3D@26216" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26216" type="MultiMeshInstance3D" parent="Details" unique_id=1331497566]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_f7oum")
 
-[node name="@MultiMeshInstance3D@26217" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26217" type="MultiMeshInstance3D" parent="Details" unique_id=679701152]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_daqti")
 
-[node name="@MultiMeshInstance3D@26218" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26218" type="MultiMeshInstance3D" parent="Details" unique_id=1568009526]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_28nnt")
 
-[node name="@MultiMeshInstance3D@26219" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26219" type="MultiMeshInstance3D" parent="Details" unique_id=1523986086]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_op03r")
 
-[node name="@MultiMeshInstance3D@26220" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26220" type="MultiMeshInstance3D" parent="Details" unique_id=736196773]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_j3yfj")
 
-[node name="@MultiMeshInstance3D@26221" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26221" type="MultiMeshInstance3D" parent="Details" unique_id=272146553]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_b27wq")
 
-[node name="@MultiMeshInstance3D@26222" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26222" type="MultiMeshInstance3D" parent="Details" unique_id=1167432211]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_a2qly")
 
-[node name="@MultiMeshInstance3D@26223" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26223" type="MultiMeshInstance3D" parent="Details" unique_id=568797906]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_krccc")
 
-[node name="@MultiMeshInstance3D@26224" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26224" type="MultiMeshInstance3D" parent="Details" unique_id=393991324]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_6bu52")
 
-[node name="@MultiMeshInstance3D@26225" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26225" type="MultiMeshInstance3D" parent="Details" unique_id=747632197]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.25, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_svj0h")
 
-[node name="@MultiMeshInstance3D@26226" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26226" type="MultiMeshInstance3D" parent="Details" unique_id=1190682396]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_gfar8")
 
-[node name="@MultiMeshInstance3D@26227" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26227" type="MultiMeshInstance3D" parent="Details" unique_id=116881617]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_tbikn")
 
-[node name="@MultiMeshInstance3D@26228" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26228" type="MultiMeshInstance3D" parent="Details" unique_id=997929227]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_4lox4")
 
-[node name="@MultiMeshInstance3D@26229" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26229" type="MultiMeshInstance3D" parent="Details" unique_id=1019952905]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_r03q1")
 
-[node name="@MultiMeshInstance3D@26230" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26230" type="MultiMeshInstance3D" parent="Details" unique_id=126070360]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_0foxu")
 
-[node name="@MultiMeshInstance3D@26231" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26231" type="MultiMeshInstance3D" parent="Details" unique_id=1672005964]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_hv7oq")
 
-[node name="@MultiMeshInstance3D@26232" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26232" type="MultiMeshInstance3D" parent="Details" unique_id=1741663484]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_i2mvi")
 
-[node name="@MultiMeshInstance3D@26233" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26233" type="MultiMeshInstance3D" parent="Details" unique_id=345093508]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_doqld")
 
-[node name="@MultiMeshInstance3D@26234" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26234" type="MultiMeshInstance3D" parent="Details" unique_id=470340952]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_kr3bx")
 
-[node name="@MultiMeshInstance3D@26235" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26235" type="MultiMeshInstance3D" parent="Details" unique_id=1788944606]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_e721i")
 
-[node name="@MultiMeshInstance3D@26236" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26236" type="MultiMeshInstance3D" parent="Details" unique_id=880274851]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.5, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_1qiqr")
 
-[node name="@MultiMeshInstance3D@26237" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26237" type="MultiMeshInstance3D" parent="Details" unique_id=747387417]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_eg1ko")
 
-[node name="@MultiMeshInstance3D@26238" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26238" type="MultiMeshInstance3D" parent="Details" unique_id=629377959]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_68n3e")
 
-[node name="@MultiMeshInstance3D@26239" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26239" type="MultiMeshInstance3D" parent="Details" unique_id=867433534]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_05g7t")
 
-[node name="@MultiMeshInstance3D@26240" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26240" type="MultiMeshInstance3D" parent="Details" unique_id=1659973570]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_p3erg")
 
-[node name="@MultiMeshInstance3D@26241" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26241" type="MultiMeshInstance3D" parent="Details" unique_id=794807103]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_l3nol")
 
-[node name="@MultiMeshInstance3D@26242" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26242" type="MultiMeshInstance3D" parent="Details" unique_id=979030360]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_glccx")
 
-[node name="@MultiMeshInstance3D@26243" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26243" type="MultiMeshInstance3D" parent="Details" unique_id=1836461213]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_tk45g")
 
-[node name="@MultiMeshInstance3D@26244" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26244" type="MultiMeshInstance3D" parent="Details" unique_id=740916727]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_7wfpy")
 
-[node name="@MultiMeshInstance3D@26245" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26245" type="MultiMeshInstance3D" parent="Details" unique_id=706129382]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_5b2j3")
 
-[node name="@MultiMeshInstance3D@26246" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26246" type="MultiMeshInstance3D" parent="Details" unique_id=1013373844]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ahijm")
 
-[node name="@MultiMeshInstance3D@26247" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26247" type="MultiMeshInstance3D" parent="Details" unique_id=1764134712]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_611sa")
 
-[node name="@MultiMeshInstance3D@26248" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26248" type="MultiMeshInstance3D" parent="Details" unique_id=13931395]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, 255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_xr5qv")
 
-[node name="@MultiMeshInstance3D@26249" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26249" type="MultiMeshInstance3D" parent="Details" unique_id=1929997139]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, 276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_hkqaq")
 
-[node name="@MultiMeshInstance3D@26250" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26250" type="MultiMeshInstance3D" parent="Details" unique_id=1635898258]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63.75, -138, 297.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_snxed")
 
-[node name="@MultiMeshInstance3D@26251" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26251" type="MultiMeshInstance3D" parent="Details" unique_id=1088692977]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, -212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ix0ng")
 
-[node name="@MultiMeshInstance3D@26252" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26252" type="MultiMeshInstance3D" parent="Details" unique_id=395747995]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_t3qso")
 
-[node name="@MultiMeshInstance3D@26253" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26253" type="MultiMeshInstance3D" parent="Details" unique_id=1176885198]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_oxdur")
 
-[node name="@MultiMeshInstance3D@26254" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26254" type="MultiMeshInstance3D" parent="Details" unique_id=1725237306]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_c1fbw")
 
-[node name="@MultiMeshInstance3D@26255" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26255" type="MultiMeshInstance3D" parent="Details" unique_id=1047730415]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_npruu")
 
-[node name="@MultiMeshInstance3D@26256" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26256" type="MultiMeshInstance3D" parent="Details" unique_id=324571546]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_f4f6j")
 
-[node name="@MultiMeshInstance3D@26257" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26257" type="MultiMeshInstance3D" parent="Details" unique_id=319695906]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_6tj0q")
 
-[node name="@MultiMeshInstance3D@26258" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26258" type="MultiMeshInstance3D" parent="Details" unique_id=2144841798]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ypv4f")
 
-[node name="@MultiMeshInstance3D@26259" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26259" type="MultiMeshInstance3D" parent="Details" unique_id=1640731142]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_p0pto")
 
-[node name="@MultiMeshInstance3D@26260" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26260" type="MultiMeshInstance3D" parent="Details" unique_id=1075895797]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_4v35m")
 
-[node name="@MultiMeshInstance3D@26261" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26261" type="MultiMeshInstance3D" parent="Details" unique_id=949139771]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_lklct")
 
-[node name="@MultiMeshInstance3D@26262" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26262" type="MultiMeshInstance3D" parent="Details" unique_id=495402125]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, 233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_l6tkt")
 
-[node name="@MultiMeshInstance3D@26263" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26263" type="MultiMeshInstance3D" parent="Details" unique_id=2025646763]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, 255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_4quk3")
 
-[node name="@MultiMeshInstance3D@26264" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26264" type="MultiMeshInstance3D" parent="Details" unique_id=675305041]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, 276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_fcm02")
 
-[node name="@MultiMeshInstance3D@26265" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26265" type="MultiMeshInstance3D" parent="Details" unique_id=589727939]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, -138, 297.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_80dpp")
 
-[node name="@MultiMeshInstance3D@26266" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26266" type="MultiMeshInstance3D" parent="Details" unique_id=20766139]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_hxgej")
 
-[node name="@MultiMeshInstance3D@26267" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26267" type="MultiMeshInstance3D" parent="Details" unique_id=2040612667]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_8d3qo")
 
-[node name="@MultiMeshInstance3D@26268" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26268" type="MultiMeshInstance3D" parent="Details" unique_id=367446134]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_mvfep")
 
-[node name="@MultiMeshInstance3D@26269" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26269" type="MultiMeshInstance3D" parent="Details" unique_id=861139117]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_faod2")
 
-[node name="@MultiMeshInstance3D@26270" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26270" type="MultiMeshInstance3D" parent="Details" unique_id=571151576]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_mr8pq")
 
-[node name="@MultiMeshInstance3D@26271" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26271" type="MultiMeshInstance3D" parent="Details" unique_id=612439265]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_sdaav")
 
-[node name="@MultiMeshInstance3D@26272" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26272" type="MultiMeshInstance3D" parent="Details" unique_id=1694546839]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_hsr45")
 
-[node name="@MultiMeshInstance3D@26273" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26273" type="MultiMeshInstance3D" parent="Details" unique_id=1557820200]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_gi23m")
 
-[node name="@MultiMeshInstance3D@26274" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26274" type="MultiMeshInstance3D" parent="Details" unique_id=309483117]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_40bma")
 
-[node name="@MultiMeshInstance3D@26275" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26275" type="MultiMeshInstance3D" parent="Details" unique_id=338762230]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_o3oaj")
 
-[node name="@MultiMeshInstance3D@26276" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26276" type="MultiMeshInstance3D" parent="Details" unique_id=1072752473]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, 191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3volu")
 
-[node name="@MultiMeshInstance3D@26277" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26277" type="MultiMeshInstance3D" parent="Details" unique_id=305989615]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, 212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_41q2g")
 
-[node name="@MultiMeshInstance3D@26278" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26278" type="MultiMeshInstance3D" parent="Details" unique_id=1944374508]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, 233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_7v1ps")
 
-[node name="@MultiMeshInstance3D@26279" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26279" type="MultiMeshInstance3D" parent="Details" unique_id=408893903]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, 255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_gpjvd")
 
-[node name="@MultiMeshInstance3D@26280" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26280" type="MultiMeshInstance3D" parent="Details" unique_id=906048567]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, 276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_8q7y4")
 
-[node name="@MultiMeshInstance3D@26281" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26281" type="MultiMeshInstance3D" parent="Details" unique_id=360313869]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, 297.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_nyxlt")
 
-[node name="@MultiMeshInstance3D@26282" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26282" type="MultiMeshInstance3D" parent="Details" unique_id=1393518872]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.25, -138, 318.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_o28ai")
 
-[node name="@MultiMeshInstance3D@26283" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26283" type="MultiMeshInstance3D" parent="Details" unique_id=589779006]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_n682b")
 
-[node name="@MultiMeshInstance3D@26284" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26284" type="MultiMeshInstance3D" parent="Details" unique_id=731288672]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ofirp")
 
-[node name="@MultiMeshInstance3D@26285" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26285" type="MultiMeshInstance3D" parent="Details" unique_id=378925835]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_wayoc")
 
-[node name="@MultiMeshInstance3D@26286" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26286" type="MultiMeshInstance3D" parent="Details" unique_id=1902548837]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_yiokd")
 
-[node name="@MultiMeshInstance3D@26287" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26287" type="MultiMeshInstance3D" parent="Details" unique_id=266508082]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_bisg2")
 
-[node name="@MultiMeshInstance3D@26288" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26288" type="MultiMeshInstance3D" parent="Details" unique_id=955918067]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_t1qej")
 
-[node name="@MultiMeshInstance3D@26289" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26289" type="MultiMeshInstance3D" parent="Details" unique_id=103283033]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_fuax5")
 
-[node name="@MultiMeshInstance3D@26290" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26290" type="MultiMeshInstance3D" parent="Details" unique_id=1927436463]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_xtfn2")
 
-[node name="@MultiMeshInstance3D@26291" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26291" type="MultiMeshInstance3D" parent="Details" unique_id=439345292]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, -21.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_gn6ot")
 
-[node name="@MultiMeshInstance3D@26292" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26292" type="MultiMeshInstance3D" parent="Details" unique_id=1895970629]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, 0)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_l1kra")
 
-[node name="@MultiMeshInstance3D@26293" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26293" type="MultiMeshInstance3D" parent="Details" unique_id=2073305634]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, 191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_g3lky")
 
-[node name="@MultiMeshInstance3D@26294" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26294" type="MultiMeshInstance3D" parent="Details" unique_id=545047738]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, 212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_fkakx")
 
-[node name="@MultiMeshInstance3D@26295" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26295" type="MultiMeshInstance3D" parent="Details" unique_id=1390195391]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, 233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_cooph")
 
-[node name="@MultiMeshInstance3D@26296" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26296" type="MultiMeshInstance3D" parent="Details" unique_id=215765115]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, 255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_wrhqv")
 
-[node name="@MultiMeshInstance3D@26297" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26297" type="MultiMeshInstance3D" parent="Details" unique_id=473327466]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, 276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_u27kk")
 
-[node name="@MultiMeshInstance3D@26298" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26298" type="MultiMeshInstance3D" parent="Details" unique_id=1618365764]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, 297.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_b7je7")
 
-[node name="@MultiMeshInstance3D@26299" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26299" type="MultiMeshInstance3D" parent="Details" unique_id=586166103]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.5, -138, 318.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3xbd1")
 
-[node name="@MultiMeshInstance3D@26300" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26300" type="MultiMeshInstance3D" parent="Details" unique_id=2084822637]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, -191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_065j6")
 
-[node name="@MultiMeshInstance3D@26301" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26301" type="MultiMeshInstance3D" parent="Details" unique_id=1526436206]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_juoso")
 
-[node name="@MultiMeshInstance3D@26302" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26302" type="MultiMeshInstance3D" parent="Details" unique_id=805449763]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ply3h")
 
-[node name="@MultiMeshInstance3D@26303" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26303" type="MultiMeshInstance3D" parent="Details" unique_id=687023898]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_uvp81")
 
-[node name="@MultiMeshInstance3D@26304" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26304" type="MultiMeshInstance3D" parent="Details" unique_id=1967409734]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_x6jbu")
 
-[node name="@MultiMeshInstance3D@26305" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26305" type="MultiMeshInstance3D" parent="Details" unique_id=1501807244]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_7ecc0")
 
-[node name="@MultiMeshInstance3D@26306" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26306" type="MultiMeshInstance3D" parent="Details" unique_id=1211502825]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, -63.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_dwrgo")
 
-[node name="@MultiMeshInstance3D@26307" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26307" type="MultiMeshInstance3D" parent="Details" unique_id=1433085381]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, -42.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_g0flf")
 
-[node name="@MultiMeshInstance3D@26308" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26308" type="MultiMeshInstance3D" parent="Details" unique_id=710175711]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, 191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ua1cf")
 
-[node name="@MultiMeshInstance3D@26309" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26309" type="MultiMeshInstance3D" parent="Details" unique_id=2105088074]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, 212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ue7nx")
 
-[node name="@MultiMeshInstance3D@26310" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26310" type="MultiMeshInstance3D" parent="Details" unique_id=163929280]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, 233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_oert8")
 
-[node name="@MultiMeshInstance3D@26311" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26311" type="MultiMeshInstance3D" parent="Details" unique_id=1002146685]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, 255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_r8otr")
 
-[node name="@MultiMeshInstance3D@26312" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26312" type="MultiMeshInstance3D" parent="Details" unique_id=1659045565]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, 276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_j7a1y")
 
-[node name="@MultiMeshInstance3D@26313" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26313" type="MultiMeshInstance3D" parent="Details" unique_id=1336636629]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, 297.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_bmdb1")
 
-[node name="@MultiMeshInstance3D@26314" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26314" type="MultiMeshInstance3D" parent="Details" unique_id=1562703865]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.75, -138, 318.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_rdrew")
 
-[node name="@MultiMeshInstance3D@26315" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26315" type="MultiMeshInstance3D" parent="Details" unique_id=671059728]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, -170)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_mihi6")
 
-[node name="@MultiMeshInstance3D@26316" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26316" type="MultiMeshInstance3D" parent="Details" unique_id=893428320]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_4w6gv")
 
-[node name="@MultiMeshInstance3D@26317" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26317" type="MultiMeshInstance3D" parent="Details" unique_id=34143722]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_0fybk")
 
-[node name="@MultiMeshInstance3D@26318" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26318" type="MultiMeshInstance3D" parent="Details" unique_id=1596611642]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_int4q")
 
-[node name="@MultiMeshInstance3D@26319" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26319" type="MultiMeshInstance3D" parent="Details" unique_id=1001142795]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ckm24")
 
-[node name="@MultiMeshInstance3D@26320" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26320" type="MultiMeshInstance3D" parent="Details" unique_id=1545132454]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, 191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3way2")
 
-[node name="@MultiMeshInstance3D@26321" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26321" type="MultiMeshInstance3D" parent="Details" unique_id=1040605607]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, 212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_mukfo")
 
-[node name="@MultiMeshInstance3D@26322" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26322" type="MultiMeshInstance3D" parent="Details" unique_id=2125432772]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, 233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_m3i5p")
 
-[node name="@MultiMeshInstance3D@26323" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26323" type="MultiMeshInstance3D" parent="Details" unique_id=289542470]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, 255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_rlypi")
 
-[node name="@MultiMeshInstance3D@26324" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26324" type="MultiMeshInstance3D" parent="Details" unique_id=1638174369]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, 276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_tuvht")
 
-[node name="@MultiMeshInstance3D@26325" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26325" type="MultiMeshInstance3D" parent="Details" unique_id=1770743948]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, 297.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_7koft")
 
-[node name="@MultiMeshInstance3D@26326" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26326" type="MultiMeshInstance3D" parent="Details" unique_id=1058101011]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, -138, 318.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_npyef")
 
-[node name="@MultiMeshInstance3D@26327" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26327" type="MultiMeshInstance3D" parent="Details" unique_id=1302707667]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_npnp0")
 
-[node name="@MultiMeshInstance3D@26328" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26328" type="MultiMeshInstance3D" parent="Details" unique_id=1298942020]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_42w0o")
 
-[node name="@MultiMeshInstance3D@26329" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26329" type="MultiMeshInstance3D" parent="Details" unique_id=701044607]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_mm1o6")
 
-[node name="@MultiMeshInstance3D@26330" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26330" type="MultiMeshInstance3D" parent="Details" unique_id=482837024]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, -85)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_0meex")
 
-[node name="@MultiMeshInstance3D@26331" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26331" type="MultiMeshInstance3D" parent="Details" unique_id=1653838051]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, 191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_5ed2w")
 
-[node name="@MultiMeshInstance3D@26332" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26332" type="MultiMeshInstance3D" parent="Details" unique_id=1879319478]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, 212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3icnd")
 
-[node name="@MultiMeshInstance3D@26333" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26333" type="MultiMeshInstance3D" parent="Details" unique_id=1886579781]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, 233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_5n6qw")
 
-[node name="@MultiMeshInstance3D@26334" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26334" type="MultiMeshInstance3D" parent="Details" unique_id=109286108]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, 255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_vn5y1")
 
-[node name="@MultiMeshInstance3D@26335" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26335" type="MultiMeshInstance3D" parent="Details" unique_id=1265196033]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, 276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_wvbrn")
 
-[node name="@MultiMeshInstance3D@26336" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26336" type="MultiMeshInstance3D" parent="Details" unique_id=1752935946]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, 297.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_dthnv")
 
-[node name="@MultiMeshInstance3D@26337" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26337" type="MultiMeshInstance3D" parent="Details" unique_id=667739576]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.25, -138, 318.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_m5ix3")
 
-[node name="@MultiMeshInstance3D@26338" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26338" type="MultiMeshInstance3D" parent="Details" unique_id=1861848608]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.5, -138, -148.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_f832a")
 
-[node name="@MultiMeshInstance3D@26339" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26339" type="MultiMeshInstance3D" parent="Details" unique_id=290721563]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.5, -138, -127.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_o8glf")
 
-[node name="@MultiMeshInstance3D@26340" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26340" type="MultiMeshInstance3D" parent="Details" unique_id=158224853]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.5, -138, -106.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3gcbf")
 
-[node name="@MultiMeshInstance3D@26341" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26341" type="MultiMeshInstance3D" parent="Details" unique_id=1877817236]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.5, -138, 191.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_hvn0c")
 
-[node name="@MultiMeshInstance3D@26342" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26342" type="MultiMeshInstance3D" parent="Details" unique_id=448539297]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.5, -138, 212.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ihaym")
 
-[node name="@MultiMeshInstance3D@26343" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26343" type="MultiMeshInstance3D" parent="Details" unique_id=1363630719]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.5, -138, 233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_ykrhq")
 
-[node name="@MultiMeshInstance3D@26344" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26344" type="MultiMeshInstance3D" parent="Details" unique_id=785016529]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.5, -138, 255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_tttee")
 
-[node name="@MultiMeshInstance3D@26345" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26345" type="MultiMeshInstance3D" parent="Details" unique_id=771811436]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.5, -138, 276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_vq7ts")
 
-[node name="@MultiMeshInstance3D@26346" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26346" type="MultiMeshInstance3D" parent="Details" unique_id=164020828]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.5, -138, 297.5)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_nqaws")
 
-[node name="@MultiMeshInstance3D@26347" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26347" type="MultiMeshInstance3D" parent="Details" unique_id=1049779548]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 212.5, -138, 318.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_one36")
 
-[node name="@MultiMeshInstance3D@26348" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26348" type="MultiMeshInstance3D" parent="Details" unique_id=225997300]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 233.75, -138, 233.75)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_aay0l")
 
-[node name="@MultiMeshInstance3D@26349" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26349" type="MultiMeshInstance3D" parent="Details" unique_id=351893759]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 233.75, -138, 255)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_3khli")
 
-[node name="@MultiMeshInstance3D@26350" type="MultiMeshInstance3D" parent="Details"]
+[node name="@MultiMeshInstance3D@26350" type="MultiMeshInstance3D" parent="Details" unique_id=372429256]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 233.75, -138, 276.25)
 material_override = ExtResource("11_newxm")
 visibility_range_end = 96.0
 multimesh = SubResource("MultiMesh_4bs12")
 
-[node name="Rocks" type="Node3D" parent="."]
+[node name="Rocks" type="Node3D" parent="." unique_id=1284495083]
 
-[node name="Rock" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock" parent="Rocks" unique_id=1260863771 instance=ExtResource("20_l14dm")]
 transform = Transform3D(1, 0, 0, 0, 0.91007, -0.414455, 0, 0.414455, 0.91007, 109.496, 3.12322, 9.14622)
 
-[node name="Rock3" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock3" parent="Rocks" unique_id=1633781689 instance=ExtResource("20_l14dm")]
 transform = Transform3D(0.60944, -0.328593, -0.721533, 0.467514, 0.883952, -0.00767705, 0.640323, -0.332648, 0.692338, 109.496, 4.55646, 5.77549)
 
-[node name="Rock2" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock2" parent="Rocks" unique_id=1189615996 instance=ExtResource("20_l14dm")]
 transform = Transform3D(0.831815, -1.24354, 0.10815, -0.476716, -0.436598, -1.35356, 1.15361, 0.716236, -0.637322, 113.764, 3.12322, 5.79957)
 
-[node name="Rock7" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock7" parent="Rocks" unique_id=595289920 instance=ExtResource("20_l14dm")]
 transform = Transform3D(0.127884, 0.473113, 0.871671, 0.390425, 0.783909, -0.482759, -0.911709, 0.402059, -0.0844657, -11.7517, 0.42075, 8.21375)
 
-[node name="Rock8" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock8" parent="Rocks" unique_id=1758916557 instance=ExtResource("20_l14dm")]
 transform = Transform3D(0.743849, -0.309876, 0.59217, 0.591727, 0.717265, -0.367955, -0.310722, 0.624106, 0.716899, -14.9873, 2.11578, 8.48578)
 
-[node name="Rock9" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock9" parent="Rocks" unique_id=401655762 instance=ExtResource("20_l14dm")]
 transform = Transform3D(1.21469, 0.519335, -0.710513, -0.242746, -0.966311, -1.1213, -0.845938, 1.023, -0.698465, -14.5169, 2.47028, 4.02175)
 
-[node name="Rock10" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock10" parent="Rocks" unique_id=1894893977 instance=ExtResource("20_l14dm")]
 transform = Transform3D(-1.32722, 1.41521, -0.485444, 1.33778, 1.4131, 0.462074, 0.669957, -0.0180704, -1.88437, -35.0071, 0.499065, 122.842)
 
-[node name="Rock11" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock11" parent="Rocks" unique_id=1792928580 instance=ExtResource("20_l14dm")]
 transform = Transform3D(-0.0199785, 1.70429, 1.04642, 1.97128, 0.193204, -0.277032, -0.337158, 1.02862, -1.68174, -34.1839, -0.412387, 126.293)
 
-[node name="Rock12" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock12" parent="Rocks" unique_id=1959322202 instance=ExtResource("20_l14dm")]
 transform = Transform3D(-1.09794, 0.735982, -1.50095, 1.16784, -0.94718, -1.31871, -1.19611, -1.60037, 0.090218, -38.0819, 1.6705, 127.154)
 
-[node name="Rock13" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock13" parent="Rocks" unique_id=1920645657 instance=ExtResource("20_l14dm")]
 transform = Transform3D(-1.59697, -1.20227, 0.065251, -1.2033, 1.58985, -0.156391, 0.0421415, -0.164133, -1.99281, 110.572, 9.99658, 277.026)
 
-[node name="Rock14" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock14" parent="Rocks" unique_id=189325018 instance=ExtResource("20_l14dm")]
 transform = Transform3D(-1.77847, -0.320325, 0.857003, 0.304187, 1.55981, 1.21427, -0.862863, 1.21011, -1.33832, 113.57, 10.0272, 296.484)
 
-[node name="Rock15" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock15" parent="Rocks" unique_id=635310241 instance=ExtResource("20_l14dm")]
 transform = Transform3D(-0.86681, 1.44069, 1.08307, -0.750412, 0.804232, -1.67036, -1.63876, -1.13032, 0.191998, 110.96, 3.7132, 291.475)
 
-[node name="Rock4" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock4" parent="Rocks" unique_id=95843926 instance=ExtResource("20_l14dm")]
 transform = Transform3D(0.945785, 0.992928, 0.159777, -0.322756, 1.84014, -0.703021, -0.339063, 1.01804, 1.11489, 150.823, 3.6703, -31.1872)
 
-[node name="Rock5" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock5" parent="Rocks" unique_id=1265816733 instance=ExtResource("20_l14dm")]
 transform = Transform3D(2.04561, -0.0966411, -0.628097, 0.355419, 1.04991, 0.148872, 0.998067, -0.175807, 1.23432, 149.717, 6.99279, -36.0087)
 
-[node name="Rock6" parent="Rocks" instance=ExtResource("20_l14dm")]
+[node name="Rock6" parent="Rocks" unique_id=1389143725 instance=ExtResource("20_l14dm")]
 transform = Transform3D(2.09245, -1.44429, -0.622894, -2.01325, -0.191459, -1.38151, 1.82959, 1.44111, -0.807805, 155.257, 2.42501, -37.7761)
 
-[node name="Trees" type="Node3D" parent="."]
+[node name="Trees" type="Node3D" parent="." unique_id=1326046693]
 
-[node name="SmallPalm" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm" parent="Trees" unique_id=29683893 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.0852778, 0, -0.996357, 0, 1, 0, 0.996357, 0, -0.0852778, 122.185, 3.2204, 3.12719)
 
-[node name="SmallPalm2" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm2" parent="Trees" unique_id=1728188062 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.658847, 0, -0.752277, 0, 1, 0, 0.752277, 0, -0.658847, 99.0752, 3.2204, -2.64847)
 
-[node name="SmallPalm45" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm45" parent="Trees" unique_id=594895131 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.677441, 0, -0.735577, 0, 1, 0, 0.735577, 0, -0.677441, 52.9055, 3.2204, -44.943)
 
-[node name="SmallPalm46" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm46" parent="Trees" unique_id=1683695208 instance=ExtResource("6_eohaj")]
 transform = Transform3D(0.800281, 0, 0.599625, -0.0452304, 0.997151, 0.0603662, -0.597916, -0.0754312, 0.798001, 49.1283, 3.2204, -52.4738)
 
-[node name="SmallPalm3" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm3" parent="Trees" unique_id=120534838 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.353548, 1.84029e-08, -1.18331, 0.198236, 1.21755, -0.0592285, 1.16659, -0.206894, -0.348552, 120.981, 5.60853, -6.65808)
 
-[node name="SmallPalm4" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm4" parent="Trees" unique_id=1895964055 instance=ExtResource("6_eohaj")]
 transform = Transform3D(0.654849, -0.0644849, 1.0451, 0.0598564, 1.23295, 0.0385698, -1.04538, 0.0302013, 0.656885, 111.656, 5.60854, -9.03161)
 
-[node name="SmallPalm5" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm5" parent="Trees" unique_id=567382991 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.978824, 0, 0.204701, 0, 1, 0, -0.204701, 0, -0.978824, 193.725, 12.8422, -102.682)
 
-[node name="SmallPalm6" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm6" parent="Trees" unique_id=744157448 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.667417, 0, 0.744684, 0, 1, 0, -0.744684, 0, -0.667417, 202.243, 12.8422, -124.928)
 
-[node name="SmallPalm7" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm7" parent="Trees" unique_id=1623502515 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-1.11549, 0.205387, 0.488582, 0.198236, 1.21755, -0.0592285, -0.491527, 0.0249274, -1.1327, 203.584, 15.2304, -102.699)
 
-[node name="SmallPalm8" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm8" parent="Trees" unique_id=1048720842 instance=ExtResource("6_eohaj")]
 transform = Transform3D(0.958864, -0.022212, -0.778018, 0.0598564, 1.23295, 0.0385698, 0.77603, -0.0676539, 0.958345, 207.064, 15.2304, -111.67)
 
-[node name="SmallPalm35" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm35" parent="Trees" unique_id=1702566541 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.829027, 0, -0.559207, 0, 1, 0, 0.559207, 0, -0.829027, 201.73, 19.4892, 278.253)
 
-[node name="SmallPalm36" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm36" parent="Trees" unique_id=1131532919 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.999181, 0, 0.0404627, 0, 1, 0, -0.0404627, 0, -0.999181, 191.715, 19.4892, 256.639)
 
-[node name="SmallPalm37" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm37" parent="Trees" unique_id=94220107 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-1.12996, 0.16103, -0.471681, 0.198236, 1.21755, -0.0592285, 0.457287, -0.129902, -1.13984, 208.589, 21.8774, 271.171)
 
-[node name="SmallPalm43" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm43" parent="Trees" unique_id=2013975602 instance=ExtResource("6_eohaj")]
 transform = Transform3D(0.95822, -0.192736, -0.754906, 0.198236, 1.21755, -0.0592285, 0.753479, -0.0752186, 0.975622, 146.391, 21.8774, 274.959)
 
-[node name="SmallPalm44" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm44" parent="Trees" unique_id=1502668887 instance=ExtResource("6_eohaj")]
 transform = Transform3D(1.21791, -0.195315, 0.0612794, 0.198236, 1.21755, -0.0592285, -0.0510435, 0.068245, 1.23206, 178.324, 18.414, 220.463)
 
-[node name="SmallPalm38" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm38" parent="Trees" unique_id=2144893511 instance=ExtResource("6_eohaj")]
 transform = Transform3D(1.2248, -0.0639943, 0.144919, 0.0598564, 1.23295, 0.0385698, -0.146677, -0.0312274, 1.22586, 204.582, 21.8774, 262.423)
 
-[node name="SmallPalm39" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm39" parent="Trees" unique_id=340580530 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.452839, 0, 0.891592, 0, 1, 0, -0.891592, 0, -0.452839, 158.199, 19.3522, 309.056)
 
-[node name="SmallPalm40" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm40" parent="Trees" unique_id=1392547498 instance=ExtResource("6_eohaj")]
 transform = Transform3D(0.163222, 0, 0.986589, 0, 1, 0, -0.986589, 0, 0.163222, 180.881, 19.3522, 301.78)
 
-[node name="SmallPalm41" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm41" parent="Trees" unique_id=1060370437 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.31463, 0.109079, 1.18926, 0.198236, 1.21755, -0.0592285, -1.17768, 0.175804, -0.327697, 164.382, 21.7404, 316.736)
 
-[node name="SmallPalm42" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm42" parent="Trees" unique_id=1910295326 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.00529659, 0.0388717, -1.23438, 0.0598564, 1.23295, 0.0385698, 1.23354, -0.0596608, -0.00717206, 173.557, 21.7404, 313.837)
 
-[node name="SmallPalm9" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm9" parent="Trees" unique_id=1985300851 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.659044, 0, -0.752105, 0, 1, 0, 0.752105, 0, -0.659044, -29.8388, 13.8473, -136.025)
 
-[node name="SmallPalm10" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm10" parent="Trees" unique_id=1352230570 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.0808078, 0, 0.99673, 0, 1, 0, -0.99673, 0, -0.0808078, -6.90336, 13.8473, -155.857)
 
-[node name="SmallPalm11" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm11" parent="Trees" unique_id=837041056 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.976017, 0.122586, -0.746718, 0.198236, 1.21755, -0.0592285, 0.730286, -0.166667, -0.981901, -25.0115, 16.2355, -144.621)
 
-[node name="SmallPalm12" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm12" parent="Trees" unique_id=2134458973 instance=ExtResource("6_eohaj")]
 transform = Transform3D(0.293887, 0.0232497, -1.1993, 0.0598564, 1.23295, 0.0385698, 1.19803, -0.0673043, 0.292271, -11.087, 16.2355, -142.384)
 
-[node name="SmallPalm13" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm13" parent="Trees" unique_id=1287798264 instance=ExtResource("6_eohaj")]
 transform = Transform3D(0.0305912, 0, -0.999532, 0, 1, 0, 0.999532, 0, 0.0305912, -102.257, 22.6499, 59.0872)
 
-[node name="SmallPalm14" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm14" parent="Trees" unique_id=332116196 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.738632, 0, 0.674109, 0, 1, 0, -0.674109, 0, -0.738632, -98.9985, 22.6499, 28.9422)
 
-[node name="SmallPalm15" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm15" parent="Trees" unique_id=2101220018 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.216179, -0.0239412, -1.2157, 0.198236, 1.21755, -0.0592285, 1.19966, -0.205504, -0.209281, -104.586, 25.0381, 49.5075)
 
-[node name="SmallPalm16" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm16" parent="Trees" unique_id=844055579 instance=ExtResource("6_eohaj")]
 transform = Transform3D(1.03175, -0.0288749, -0.678144, 0.0598564, 1.23295, 0.0385698, 0.676113, -0.0650896, 1.03144, -92.874, 25.0381, 41.6511)
 
-[node name="SmallPalm17" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm17" parent="Trees" unique_id=1253273560 instance=ExtResource("6_eohaj")]
 transform = Transform3D(0.975458, 0, 0.220187, 0, 1, 0, -0.220187, 0, 0.975458, -140.108, 47.0613, 121.597)
 
-[node name="SmallPalm18" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm18" parent="Trees" unique_id=2038192460 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.514155, 0, -0.857697, 0, 1, 0, 0.857697, 0, -0.514155, -131.878, 47.0613, 149.867)
 
-[node name="SmallPalm19" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm19" parent="Trees" unique_id=1493864504 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.965245, 0.120138, -0.760982, 0.198236, 1.21755, -0.0592285, 0.744466, -0.16844, -0.970888, -133.636, 49.4495, 129.035)
 
-[node name="SmallPalm20" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm20" parent="Trees" unique_id=215454511 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.479329, -0.0123331, 1.13812, 0.0598564, 1.23295, 0.0385698, -1.13661, 0.0701307, -0.477934, -140.427, 49.4495, 141.395)
 
-[node name="SmallPalm21" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm21" parent="Trees" unique_id=2081264722 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.996868, 0, 0.0790854, 0, 1, 0, -0.0790854, 0, -0.996868, -139.603, 51.2715, -122.04)
 
-[node name="SmallPalm22" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm22" parent="Trees" unique_id=1540595795 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-1.09606, 0.204294, 0.53118, 0.198236, 1.21755, -0.0592285, -0.53347, 0.0326971, -1.11336, -122.941, 53.6597, -135.325)
 
-[node name="SmallPalm23" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm23" parent="Trees" unique_id=464864837 instance=ExtResource("6_eohaj")]
 transform = Transform3D(0.804869, -0.0682988, 0.93421, 0.0598564, 1.23295, 0.0385698, -0.934789, 0.0201416, 0.806841, -137.032, 53.6597, -135.911)
 
-[node name="SmallPalm24" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm24" parent="Trees" unique_id=1961092643 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.891086, 0, -0.453835, 0, 1, 0, 0.453835, 0, -0.891086, 136.665, 61.1422, -119.024)
 
-[node name="SmallPalm25" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm25" parent="Trees" unique_id=1334378682 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-1.21322, 0.191238, -0.12938, 0.198236, 1.21755, -0.0592285, 0.11838, -0.0789514, -1.22678, 143.921, 63.5304, -139.061)
 
-[node name="SmallPalm26" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm26" parent="Trees" unique_id=368052556 instance=ExtResource("6_eohaj")]
 transform = Transform3D(0.197286, -0.0476864, 1.21821, 0.0598564, 1.23295, 0.0385698, -1.21767, 0.0528812, 0.199269, 131.604, 63.5304, -132.192)
 
-[node name="SmallPalm27" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm27" parent="Trees" unique_id=607463598 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.873537, 0.224619, 0.979668, 0.185577, 1.43804, -0.0737903, -0.734259, 0.0962209, -1.18415, 28.9313, 43.1116, -153.161)
 
-[node name="SmallPalm28" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm28" parent="Trees" unique_id=1996367062 instance=ExtResource("6_eohaj")]
 transform = Transform3D(1.09742, -0.0812807, 0.889986, 0.0651467, 1.40855, 0.0483762, -0.773425, 0.00331429, 1.26688, 12.5395, 43.1116, -157.712)
 
-[node name="SmallPalm29" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm29" parent="Trees" unique_id=240573264 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-1.03056, 0.18076, -0.670807, 0.185577, 1.43804, -0.0737903, 0.490051, -0.164433, -1.38274, -38.1355, 44.4864, -87.4987)
 
-[node name="SmallPalm30" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm30" parent="Trees" unique_id=904989327 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.248258, -0.0307157, 1.52198, 0.0651467, 1.40855, 0.0483762, -1.31942, 0.0753265, -0.283981, -49.0779, 44.4864, -74.4733)
 
-[node name="SmallPalm31" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm31" parent="Trees" unique_id=1536192904 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-1.13637, 0.226409, -0.152277, 0.185577, 1.43804, -0.0737903, 0.104198, -0.0919304, -1.5293, -85.3727, 17.487, 151.737)
 
-[node name="SmallPalm32" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm32" parent="Trees" unique_id=504567407 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-1.1376, 0.0344847, 0.824221, 0.0651467, 1.40855, 0.0483762, -0.713006, 0.0736772, -1.31062, -103.599, 17.487, 156.778)
 
-[node name="SmallPalm33" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm33" parent="Trees" unique_id=60678492 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.664994, 0.109411, -0.431059, 0.0411028, 0.787214, 0.136401, 0.442824, 0.0912351, -0.659987, -96.9086, 17.487, 156.778)
 
-[node name="SmallPalm34" parent="Trees" instance=ExtResource("6_eohaj")]
+[node name="SmallPalm34" parent="Trees" unique_id=1714374045 instance=ExtResource("6_eohaj")]
 transform = Transform3D(-0.665459, 0.110615, -0.430033, 0.0432302, 0.787238, 0.135599, 0.441922, 0.0895567, -0.660821, -141.12, 44.9931, 156.778)
 
-[node name="MultiMeshInstance3D" type="MultiMeshInstance3D" parent="Trees"]
+[node name="MultiMeshInstance3D" type="MultiMeshInstance3D" parent="Trees" unique_id=1051645856]
 multimesh = SubResource("MultiMesh_581k6")
 
-[node name="Buoys" type="Node3D" parent="."]
+[node name="Buoys" type="Node3D" parent="." unique_id=1292842446]
 
-[node name="Buoy" parent="Buoys" instance=ExtResource("13_rrvhk")]
+[node name="Buoy" parent="Buoys" unique_id=1937500217 instance=ExtResource("13_rrvhk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0867748, 2, 110.832)
 buoyancy_multiplier = 4000.0
 
-[node name="Buoy2" parent="Buoys" instance=ExtResource("13_rrvhk")]
+[node name="Buoy2" parent="Buoys" unique_id=1914091858 instance=ExtResource("13_rrvhk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.045, 2, 62.1424)
 buoyancy_multiplier = 4000.0
 
-[node name="Buoy3" parent="Buoys" instance=ExtResource("13_rrvhk")]
+[node name="Buoy3" parent="Buoys" unique_id=1809377573 instance=ExtResource("13_rrvhk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 79.4583, 2, 141.355)
 buoyancy_multiplier = 4000.0
 
-[node name="Buoy4" parent="Buoys" instance=ExtResource("13_rrvhk")]
+[node name="Buoy4" parent="Buoys" unique_id=2036921810 instance=ExtResource("13_rrvhk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.64504, 2, 298.068)
 buoyancy_multiplier = 4000.0
 
-[node name="Buoy5" parent="Buoys" instance=ExtResource("13_rrvhk")]
+[node name="Buoy5" parent="Buoys" unique_id=382738009 instance=ExtResource("13_rrvhk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 234.171, 2, 156.425)
 buoyancy_multiplier = 4000.0
 
-[node name="Buoy6" parent="Buoys" instance=ExtResource("13_rrvhk")]
+[node name="Buoy6" parent="Buoys" unique_id=161014009 instance=ExtResource("13_rrvhk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 229.281, 2.00002, 12.0107)
 buoyancy_multiplier = 4000.0
 
-[node name="Interactables" type="Node3D" parent="."]
+[node name="Interactables" type="Node3D" parent="." unique_id=39982804]
 
-[node name="TrafficCone" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone" parent="Interactables" unique_id=898844917 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 82.9329, 6.63463, -18.0106)
 
-[node name="TrafficCone2" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone2" parent="Interactables" unique_id=1188965679 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 79.5419, 6.44652, -18.875)
 
-[node name="TrafficCone3" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone3" parent="Interactables" unique_id=48485886 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75.8509, 6.20668, -20.7303)
 
-[node name="TrafficCone4" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone4" parent="Interactables" unique_id=1228900556 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72.1829, 5.92655, -23.5596)
 
-[node name="TrafficCone5" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone5" parent="Interactables" unique_id=1042714501 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68.7217, 5.71519, -26.0541)
 
-[node name="TrafficCone6" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone6" parent="Interactables" unique_id=1160367779 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.1926, 5.47763, -29.7126)
 
-[node name="TrafficCone7" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone7" parent="Interactables" unique_id=1173456909 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 64.5018, 5.26075, -33.4798)
 
-[node name="TrafficCone8" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone8" parent="Interactables" unique_id=1756518762 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.1217, 5.58554, -20.5377)
 
-[node name="TrafficCone9" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone9" parent="Interactables" unique_id=1218853083 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.2626, 5.99132, -18.5905)
 
-[node name="TrafficCone10" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone10" parent="Interactables" unique_id=1520728065 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.31031, 6.29376, -17.6118)
 
-[node name="TrafficCone11" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone11" parent="Interactables" unique_id=1307769772 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.84654, 6.64123, -17.0596)
 
-[node name="TrafficCone12" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone12" parent="Interactables" unique_id=368679909 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05623, 6.89454, -17.2208)
 
-[node name="TrafficCone13" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone13" parent="Interactables" unique_id=1591759743 instance=ExtResource("19_363ur")]
 transform = Transform3D(0.99861, -0.0414077, -0.0326152, 0.0420847, 0.998907, 0.0203506, 0.0317369, -0.0216949, 0.999261, -6.70291, 7.12571, -18.2048)
 
-[node name="TrafficCone14" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone14" parent="Interactables" unique_id=1348143600 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.4729, 15.7586, -99.8325)
 
-[node name="TrafficCone15" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone15" parent="Interactables" unique_id=1936527329 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.0507, 15.751, -99.9829)
 
-[node name="TrafficCone16" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone16" parent="Interactables" unique_id=1316725691 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.8338, 15.746, -100.386)
 
-[node name="TrafficCone17" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone17" parent="Interactables" unique_id=1746527183 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.9728, 17.5438, -119.203)
 
-[node name="TrafficCone18" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone18" parent="Interactables" unique_id=1196905789 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 49.7668, 17.5368, -119.618)
 
-[node name="TrafficCone19" parent="Interactables" instance=ExtResource("19_363ur")]
+[node name="TrafficCone19" parent="Interactables" unique_id=1021431598 instance=ExtResource("19_363ur")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.8878, 17.5138, -120.002)
 
-[node name="ItemBoxes" type="Node3D" parent="."]
+[node name="ItemBoxes" type="Node3D" parent="." unique_id=1562326478]
 
-[node name="ItemBox" parent="ItemBoxes" instance=ExtResource("18_gnup0")]
+[node name="ItemBox" parent="ItemBoxes" unique_id=1129787831 instance=ExtResource("18_gnup0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.595844, 6.90372, -32.3372)
 
-[node name="ItemBox2" parent="ItemBoxes" instance=ExtResource("18_gnup0")]
+[node name="ItemBox2" parent="ItemBoxes" unique_id=1727143612 instance=ExtResource("18_gnup0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.620744, 7.16718, -28.8249)
 
-[node name="ItemBox3" parent="ItemBoxes" instance=ExtResource("18_gnup0")]
+[node name="ItemBox3" parent="ItemBoxes" unique_id=1062208358 instance=ExtResource("18_gnup0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.598794, 7.43811, -25.0768)
 
-[node name="ItemBox4" parent="ItemBoxes" instance=ExtResource("18_gnup0")]
+[node name="ItemBox4" parent="ItemBoxes" unique_id=1597251744 instance=ExtResource("18_gnup0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.378864, 7.68555, -21.4824)
 
-[node name="ItemBox5" parent="ItemBoxes" instance=ExtResource("18_gnup0")]
+[node name="ItemBox5" parent="ItemBoxes" unique_id=991453179 instance=ExtResource("18_gnup0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 94.1853, 8.43733, -31.4375)
 
-[node name="ItemBox6" parent="ItemBoxes" instance=ExtResource("18_gnup0")]
+[node name="ItemBox6" parent="ItemBoxes" unique_id=987906381 instance=ExtResource("18_gnup0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 94.1604, 8.47891, -27.9252)
 
-[node name="ItemBox7" parent="ItemBoxes" instance=ExtResource("18_gnup0")]
+[node name="ItemBox7" parent="ItemBoxes" unique_id=715009141 instance=ExtResource("18_gnup0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 94.1823, 8.63599, -24.1771)
 
-[node name="ItemBox8" parent="ItemBoxes" instance=ExtResource("18_gnup0")]
+[node name="ItemBox8" parent="ItemBoxes" unique_id=202359732 instance=ExtResource("18_gnup0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 94.4022, 8.90453, -20.5827)
 
-[node name="ItemBox9" parent="ItemBoxes" instance=ExtResource("18_gnup0")]
+[node name="ItemBox9" parent="ItemBoxes" unique_id=1210325298 instance=ExtResource("18_gnup0")]
 transform = Transform3D(0.589746, 0, 0.807589, 0, 1, 0, -0.807589, 0, 0.589746, 58.3724, 8.01579, -10.6462)
 
-[node name="ItemBox10" parent="ItemBoxes" instance=ExtResource("18_gnup0")]
+[node name="ItemBox10" parent="ItemBoxes" unique_id=1564569218 instance=ExtResource("18_gnup0")]
 transform = Transform3D(0.589746, 0, 0.807589, 0, 1, 0, -0.807589, 0, 0.589746, -31.0853, 10.0747, -13.0948)
 
-[node name="Ramps" type="Node3D" parent="."]
+[node name="Ramps" type="Node3D" parent="." unique_id=1358141105]
 
-[node name="Ramp" parent="Ramps" instance=ExtResource("21_3l4hx")]
+[node name="Ramp" parent="Ramps" unique_id=474056228 instance=ExtResource("21_3l4hx")]
 transform = Transform3D(0.798455, 0.0158151, -0.601847, 0.0156405, 0.998773, 0.0469953, 0.601852, -0.0469368, 0.797227, -28.5899, 6.37821, -16.2721)
 
-[node name="Ramp2" parent="Ramps" instance=ExtResource("21_3l4hx")]
+[node name="Ramp2" parent="Ramps" unique_id=1230643812 instance=ExtResource("21_3l4hx")]
 transform = Transform3D(0.798698, -0.00132199, -0.601731, -0.00743034, 0.9999, -0.0120593, 0.601687, 0.0141028, 0.798608, 60.5956, 4.19408, -13.6864)
 
-[node name="Ramp4" parent="Ramps" instance=ExtResource("21_3l4hx")]
+[node name="Ramp4" parent="Ramps" unique_id=35436222 instance=ExtResource("21_3l4hx")]
 transform = Transform3D(0.483771, -0.00132199, 0.875194, 0.0129822, 0.9999, -0.00566565, -0.875098, 0.0141028, 0.48374, 144.499, 13.2845, -58.4133)
 
-[node name="Ramp3" parent="Ramps" instance=ExtResource("21_3l4hx")]
+[node name="Ramp3" parent="Ramps" unique_id=62421311 instance=ExtResource("21_3l4hx")]
 transform = Transform3D(0.0884208, 0.0980173, 0.991249, -0.0425426, 0.99461, -0.0945548, -0.995174, -0.0338097, 0.0921141, -17.7816, 42.4403, -78.8515)

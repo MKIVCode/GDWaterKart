@@ -1,13 +1,13 @@
-[gd_scene load_steps=2 format=3 uid="uid://b554xveqosfto"]
+[gd_scene format=3 uid="uid://b554xveqosfto"]
 
 [ext_resource type="Script" uid="uid://ohgsyp3emk0h" path="res://water/fft_waves/components/QuadTree3D.gd" id="1_mn2fq"]
 
-[node name="QuadTree3D" type="Node3D"]
+[node name="QuadTree3D" type="Node3D" unique_id=902138085]
 script = ExtResource("1_mn2fq")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=804935571]
 visible = false
 
-[node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="."]
+[node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="." unique_id=1181751405]
 
-[node name="SubQuads" type="Node3D" parent="."]
+[node name="SubQuads" type="Node3D" parent="." unique_id=1422133718]

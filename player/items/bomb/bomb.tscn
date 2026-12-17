@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=3 uid="uid://c1pwvkaumqe8i"]
+[gd_scene format=3 uid="uid://c1pwvkaumqe8i"]
 
 [ext_resource type="Script" uid="uid://blep5itepl502" path="res://player/items/bomb/bomb.gd" id="1_pb7k5"]
 [ext_resource type="PackedScene" uid="uid://chs3jrpw5elvr" path="res://player/items/bomb/Explosion/explosion.tscn" id="2_3bvsj"]
@@ -68,7 +68,7 @@ turbulence_influence_max = 0.05
 [sub_resource type="QuadMesh" id="QuadMesh_8mjjj"]
 size = Vector2(0.1, 0.1)
 
-[node name="Bomb" type="RigidBody3D"]
+[node name="Bomb" type="RigidBody3D" unique_id=1933504815]
 collision_layer = 2
 collision_mask = 27
 mass = 0.5
@@ -78,18 +78,18 @@ buoyancy_multiplier = 10000.0
 buoyancy_power = 3.0
 metadata/_custom_type_script = "uid://buuv5cuiuaxlg"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1110134026]
 shape = SubResource("SphereShape3D_ksril")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=815561406]
 transform = Transform3D(0.47, 0, 0, 0, 0.47, 0, 0, 0, 0.47, 0, 0, 0)
 mesh = ExtResource("2_tflo0")
 surface_material_override/0 = SubResource("ShaderMaterial_k86ug")
 
-[node name="WaterBuoyancySensor" type="Marker3D" parent="."]
+[node name="WaterBuoyancySensor" type="Marker3D" parent="." unique_id=1257954345]
 script = ExtResource("6_2mj86")
 
-[node name="Particles" type="GPUParticles3D" parent="."]
+[node name="Particles" type="GPUParticles3D" parent="." unique_id=1827076265]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0137395, 0.619237, -0.171886)
 material_override = ExtResource("8_7jo66")
 amount = 4
@@ -98,7 +98,7 @@ local_coords = true
 process_material = SubResource("ParticleProcessMaterial_iatwy")
 draw_pass_1 = SubResource("QuadMesh_7r51q")
 
-[node name="Sparks" type="GPUParticles3D" parent="Particles"]
+[node name="Sparks" type="GPUParticles3D" parent="Particles" unique_id=1422659272]
 material_override = ExtResource("8_7jo66")
 amount = 5
 lifetime = 0.5

@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://6i7ybfwt1dk6"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://6i7ybfwt1dk6"]
 
 [ext_resource type="Texture2D" uid="uid://hvfpsb717xsu" path="res://shared/textures/spark.png" id="1_1ak6x"]
 
@@ -13,6 +13,3 @@ emission = Color(0.968627, 0.392157, 0.164706, 1)
 emission_energy_multiplier = 10.0
 billboard_mode = 3
 billboard_keep_scale = true
-particles_anim_h_frames = 1
-particles_anim_v_frames = 1
-particles_anim_loop = false

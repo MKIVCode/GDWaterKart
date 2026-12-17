@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=3 uid="uid://cy36aygvs66pn"]
+[gd_scene format=3 uid="uid://cy36aygvs66pn"]
 
 [ext_resource type="PackedScene" uid="uid://kod0awm1ha4o" path="res://addons/gdquest_gobot/model/gobot.glb" id="1_qg1mb"]
 [ext_resource type="Script" uid="uid://cykun03qk6yor" path="res://addons/gdquest_gobot/gobot_skin.gd" id="1_rwke8"]
@@ -66,6 +66,7 @@ mix_mode = 1
 fadeout_time = 0.1
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_8xvna"]
+nodes/output/position = Vector2(1653.33, 0)
 nodes/Animation/node = SubResource("AnimationNodeAnimation_g4wg5")
 nodes/Animation/position = Vector2(213.333, 373.333)
 "nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_ge76d")
@@ -84,10 +85,9 @@ nodes/HurtShot/node = SubResource("AnimationNodeOneShot_g3q2d")
 nodes/HurtShot/position = Vector2(640, 53.3333)
 nodes/OneShot/node = SubResource("AnimationNodeOneShot_x5eul")
 nodes/OneShot/position = Vector2(933.333, 160)
-nodes/output/position = Vector2(1653.33, 0)
-node_connections = [&"Blend2", 0, &"OneShot", &"Blend2", 1, &"Animation 2", &"FlipShot", 0, &"Animation 3", &"FlipShot", 1, &"Flip", &"HurtShot", 0, &"FlipShot", &"HurtShot", 1, &"Animation", &"OneShot", 0, &"HurtShot", &"OneShot", 1, &"Animation 4", &"output", 0, &"Blend2"]
+node_connections = [&"output", 0, &"Blend2", &"Blend2", 0, &"OneShot", &"Blend2", 1, &"Animation 2", &"FlipShot", 0, &"Animation 3", &"FlipShot", 1, &"Flip", &"HurtShot", 0, &"FlipShot", &"HurtShot", 1, &"Animation", &"OneShot", 0, &"HurtShot", &"OneShot", 1, &"Animation 4"]
 
-[node name="GobotSkin" type="Node3D" node_paths=PackedStringArray("gobot_model", "IKTargetLeftArm", "IKTargetRightArm")]
+[node name="GobotSkin" type="Node3D" unique_id=667805241 node_paths=PackedStringArray("gobot_model", "IKTargetLeftArm", "IKTargetRightArm")]
 script = ExtResource("1_rwke8")
 gobot_model = NodePath("gobot/Armature/Skeleton3D/Gobot")
 blink = false
@@ -98,9 +98,9 @@ _close_eye = ExtResource("3_atmtp")
 IKTargetLeftArm = NodePath("gobot/Armature/Skeleton3D/IKLeftArm/Node3D")
 IKTargetRightArm = NodePath("gobot/Armature/Skeleton3D/IKLeftIKRightArm/Node3D")
 
-[node name="gobot" parent="." instance=ExtResource("1_qg1mb")]
+[node name="gobot" parent="." unique_id=77691561 instance=ExtResource("1_qg1mb")]
 
-[node name="Skeleton3D" parent="gobot/Armature" index="0"]
+[node name="Skeleton3D" parent="gobot/Armature" parent_id_path=PackedInt32Array(77691561, 1320396888) index="0" unique_id=849027557]
 bones/0/position = Vector3(0.137431, 0.225964, 0.141049)
 bones/0/rotation = Quaternion(-0.0532793, 0.0140997, -0.283032, 0.957526)
 bones/1/position = Vector3(-0.137431, 0.225965, 0.141049)
@@ -131,42 +131,42 @@ bones/23/rotation = Quaternion(-0.502333, -1.50198e-05, 2.85027e-05, 0.864674)
 bones/24/position = Vector3(1.5192e-10, 0.189977, -8.26549e-09)
 bones/24/rotation = Quaternion(-0.0697565, 4.6157e-08, 3.35179e-09, 0.997564)
 
-[node name="IKLeftArm" type="SkeletonIK3D" parent="gobot/Armature/Skeleton3D" index="0"]
+[node name="IKLeftArm" type="SkeletonIK3D" parent="gobot/Armature/Skeleton3D" index="0" unique_id=443901387]
 root_bone = &"UpperArm.L"
 tip_bone = &"Thumb_2.L"
 target_node = NodePath("Node3D")
 script = ExtResource("5_n25xx")
 
-[node name="Node3D" type="Marker3D" parent="gobot/Armature/Skeleton3D/IKLeftArm"]
+[node name="Node3D" type="Marker3D" parent="gobot/Armature/Skeleton3D/IKLeftArm" unique_id=2020303493]
 transform = Transform3D(0.996716, -0.0787191, 0.0190093, -0.0657615, -0.923759, -0.377287, 0.0472596, 0.374798, -0.925901, 0.0637868, 0.505609, 0.342251)
 
-[node name="IKLeftIKRightArm" type="SkeletonIK3D" parent="gobot/Armature/Skeleton3D" index="1"]
+[node name="IKLeftIKRightArm" type="SkeletonIK3D" parent="gobot/Armature/Skeleton3D" index="1" unique_id=1951686291]
 root_bone = &"UpperArm.R"
 tip_bone = &"Thumb_2.R"
 target_node = NodePath("Node3D")
 script = ExtResource("5_n25xx")
 
-[node name="Node3D" type="Marker3D" parent="gobot/Armature/Skeleton3D/IKLeftIKRightArm"]
+[node name="Node3D" type="Marker3D" parent="gobot/Armature/Skeleton3D/IKLeftIKRightArm" unique_id=760174038]
 transform = Transform3D(0.988758, -0.146704, -0.0289164, -0.136666, -0.808191, -0.572843, 0.0606686, 0.570355, -0.819155, -0.0953813, 0.401295, 0.232336)
 
-[node name="Gobot" parent="gobot/Armature/Skeleton3D" index="2"]
+[node name="Gobot" parent="gobot/Armature/Skeleton3D" index="2" unique_id=1047143111]
 material_overlay = SubResource("StandardMaterial3D_t4001")
 surface_material_override/0 = SubResource("StandardMaterial3D_3368a")
 surface_material_override/1 = SubResource("StandardMaterial3D_f5nav")
 
-[node name="BlinkTimer" type="Timer" parent="."]
+[node name="BlinkTimer" type="Timer" parent="." unique_id=1441677650]
 unique_name_in_owner = true
 wait_time = 0.2
 one_shot = true
 autostart = true
 
-[node name="ClosedEyesTimer" type="Timer" parent="."]
+[node name="ClosedEyesTimer" type="Timer" parent="." unique_id=792390705]
 unique_name_in_owner = true
 wait_time = 0.2
 one_shot = true
 autostart = true
 
-[node name="AnimationTree" type="AnimationTree" parent="."]
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=568701821]
 unique_name_in_owner = true
 root_node = NodePath("%AnimationTree/../gobot")
 tree_root = SubResource("AnimationNodeBlendTree_8xvna")
@@ -175,11 +175,14 @@ parameters/Blend2/blend_amount = 1.0
 parameters/FlipShot/active = false
 parameters/FlipShot/internal_active = false
 parameters/FlipShot/request = 0
+parameters/FlipShot/observer = null
 parameters/HurtShot/active = false
 parameters/HurtShot/internal_active = false
 parameters/HurtShot/request = 0
+parameters/HurtShot/observer = null
 parameters/OneShot/active = false
 parameters/OneShot/internal_active = false
 parameters/OneShot/request = 0
+parameters/OneShot/observer = null
 
 [editable path="gobot"]
